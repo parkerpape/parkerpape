@@ -17,7 +17,7 @@ Right now I'm leading several data-science projects for **The Weather Company**,
 - **Languages:** Python · R · SQL · TypeScript / JavaScript · Java · SAS
 - **Data & ML:** pandas, NumPy, scikit-learn (PCA, regression), NLP (nltk, transformers); forecasting & feature engineering
 - **Scraping & automation:** Selenium, BeautifulSoup, requests; OpenCV for image features
-- **Visualization:** matplotlib, seaborn, Plotly · exploring Tableau & Power BI
+- **Visualization:** matplotlib, seaborn · exploring Tableau & Power BI
 - **R:** tidyverse, dplyr, haven
 - **Web:** Next.js 16, React 19, TypeScript, Tailwind CSS, Vercel
 - **Workflow:** Jupyter, Git
