@@ -35,6 +35,7 @@ Right now I'm leading several data-science projects for **The Weather Company**,
 ---
 
 ### 📫 Get in touch
+- **Website:** [parkerpape.com](https://parkerpape.com)
 - **LinkedIn:** [parker-pape](https://www.linkedin.com/in/parker-pape/)
 - **Email:** parker.w.pape@vanderbilt.edu
 
